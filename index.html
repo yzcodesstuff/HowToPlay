@@ -44,7 +44,7 @@ main:has(.shelf){max-width:76rem}
 .tile.has{background:none;border-color:transparent;box-shadow:none;padding:0}
 .has span{display:none}
 @media (max-width:36rem){.shelf{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{font-size:.8rem;padding:.25rem}.tile small{font-size:.65rem}}
-@media (min-width:40rem){.cover{float:left;height:6.5rem;width:auto;max-width:9rem;object-fit:contain;margin:0 1rem .5rem 0}main h2,main .box{clear:left}}
+@media (min-width:40rem){main:has(.cover){position:relative;max-width:46rem;padding-left:10.5rem}.cover{position:absolute;left:1rem;width:8.5rem;height:auto;max-height:11rem;object-fit:contain;object-position:top;margin:.5rem 0 0}}
 @media (max-width:39.99rem){main{padding-top:.25rem}main>p:first-child{margin:.25rem 0}main>h1:first-child{margin-top:0}h1{font-size:1.7rem;margin:.25rem 0}.cover{max-height:9rem}}
 </style>
 </head>
